@@ -1,0 +1,2 @@
+La seguridad de datos es un campo crucial en el ámbito de la tecnología de la información que se enfoca en proteger la confidencialidad, integridad y disponibilidad de la información contra amenazas y riesgos potenciales. En un mundo cada vez más digitalizado, donde la información es uno de los activos más valiosos para individuos y organizaciones, la seguridad de datos se ha convertido en una preocupación fundamental.
+
